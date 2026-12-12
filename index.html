@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EventWise - Smart Event Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🌱 EventWise</div>
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#planner">Planner</a>
+
+        <a href="#impact">Our Impact</a>
+
+        <a href="#sdg">SDG 12</a>
+
+    </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+    <div>
+
+        <span class="tag">SUSTAINABLE EVENTS • SDG 12</span>
+
+        <h1>Plan Smart.<br><span>Waste Less.</span></h1>
+
+        <p>
+
+            Make every event more sustainable.
+
+            Estimate food, plastic and paper waste,
+
+            and discover simple ways to reduce waste.
+
+        </p>
+
+        <a href="#planner" class="btn">Start Planning →</a>
+
+    </div>
+
+    <div class="hero-icon">🌍</div>
+
+</section>
+
+<section class="planner" id="planner">
+
+    <h2>Event Waste Calculator</h2>
+
+    <p>Enter your event details to estimate waste.</p>
+
+    <div class="form-box">
+
+        <label>Event Name</label>
+
+        <input type="text" id="eventName"
+
+            placeholder="Example: College Fest">
+
+        <label>Expected Attendees</label>
+
+        <input type="number" id="attendees"
+
+            placeholder="Enter number of people" min="1">
+
+        <label>Event Duration (Hours)</label>
+
+        <input type="number" id="duration"
+
+            placeholder="Enter duration" min="1">
+
+        <button onclick="calculateWaste()">
+
+            Calculate Waste
+
+        </button>
+
+    </div>
+
+    <div id="result"></div>
+
+</section>
+
+<section class="impact" id="impact">
+
+    <h2>Our Sustainability Goals</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div>🍽️</div>
+
+            <h3>Food Waste</h3>
+
+            <p>Estimate leftover food and encourage better food planning.</p>
+
+        </div>
+
+        <div class="card">
+
+            <div>🥤</div>
+
+            <h3>Plastic Reduction</h3>
+
+            <p>Promote reusable bottles and avoid disposable plastic.</p>
+
+        </div>
+
+        <div class="card">
+
+            <div>📄</div>
+
+            <h3>Paper Saving</h3>
+
+            <p>Encourage digital invitations and paperless events.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="sdg" id="sdg">
+
+    <div class="sdg-number">12</div>
+
+    <div>
+
+        <h2>United Nations SDG 12</h2>
+
+        <h3>Responsible Consumption and Production</h3>
+
+        <p>
+
+            EventWise promotes sustainable consumption
+
+            by helping event organizers estimate waste,
+
+            reduce unnecessary resources and make
+
+            environmentally responsible decisions.
+
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>🌱 EventWise</h3>
+
+    <p>Plan Smart. Waste Less. Build a Better Future.</p>
+
+    <p>© 2026 EventWise | HTML Micro Project</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
